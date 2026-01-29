@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>작은도서관 도서 검색</title>
+<style>
+body { font-family: "맑은 고딕"; background:#f5f7fa; }
+.container { max-width:600px; margin:50px auto; text-align:center; }
+select, input, button {
+  padding:10px; font-size:16px; margin:5px;
+}
+button {
+  background:#4CAF50; color:white; border:none; border-radius:5px;
+}
+table { width:100%; margin-top:20px; border-collapse:collapse; }
+th, td { border:1px solid #ccc; padding:8px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+<h2>📚 작은도서관 도서 검색</h2>
+<p>검색대상과 검색어를 입력해주세요</p>
+
+<select id="field">
+  <option value="도서명">도서명</option>
+  <option value="저자">저자</option>
+  <option value="출판사">출판사</option>
+</select>
+
+<input type="text" id="keyword" placeholder="검색어 입력">
+<button onclick="search()">검색</button>
+
+<table>
+<thead>
+<tr>
+  <th>도서명</th><th>저자</th><th>출판사</th><th>청구기호</th>
+</tr>
+</thead>
+<tbody id="result"></tbody>
+</table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
